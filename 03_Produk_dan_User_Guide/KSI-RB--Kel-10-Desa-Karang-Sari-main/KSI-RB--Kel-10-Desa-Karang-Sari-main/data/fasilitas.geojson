@@ -1,0 +1,81 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.28524,
+          -5.322581
+        ]
+      },
+      "properties": {
+        "name": "Balai Desa Karang Sari",
+        "kat": "pemerintahan",
+        "jenis": "Kantor desa",
+        "est": true,
+        "jam": "Senin-Jumat, 08.00-15.00 WIB",
+        "pengelola": "Pemerintah Desa Karang Sari",
+        "desc": "Pusat pemerintahan dan pelayanan administrasi desa.",
+        "layanan": [
+          "Surat pengantar dan keterangan",
+          "Administrasi kependudukan (pengantar)",
+          "Pengaduan warga"
+        ],
+        "src": "Perkiraan (input manual)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.28524,
+          -5.328414
+        ]
+      },
+      "properties": {
+        "name": "Posyandu (contoh 1)",
+        "kat": "kesehatan",
+        "jenis": "Posyandu",
+        "est": true,
+        "jam": "Sesuai jadwal posyandu",
+        "pengelola": "Kader posyandu",
+        "desc": "Layanan kesehatan ibu dan anak tingkat dusun.",
+        "layanan": [
+          "Penimbangan balita",
+          "Imunisasi",
+          "Pemeriksaan ibu hamil",
+          "Pemberian makanan tambahan"
+        ],
+        "src": "Perkiraan (input manual)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.276579,
+          -5.321122
+        ]
+      },
+      "properties": {
+        "name": "Posyandu (contoh 2)",
+        "kat": "kesehatan",
+        "jenis": "Posyandu",
+        "est": true,
+        "jam": "Sesuai jadwal posyandu",
+        "pengelola": "Kader posyandu",
+        "desc": "Layanan kesehatan ibu dan anak tingkat dusun.",
+        "layanan": [
+          "Penimbangan balita",
+          "Imunisasi",
+          "Pemeriksaan ibu hamil"
+        ],
+        "src": "Perkiraan (input manual)"
+      }
+    }
+  ]
+}

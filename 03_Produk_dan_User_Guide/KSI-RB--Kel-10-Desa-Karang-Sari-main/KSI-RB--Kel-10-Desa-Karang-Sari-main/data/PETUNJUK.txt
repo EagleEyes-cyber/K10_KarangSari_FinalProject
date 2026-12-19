@@ -1,0 +1,20 @@
+DATA PETA DESA
+==============
+fasilitas.geojson  -> titik fasilitas umum (dibaca otomatis, digabung dengan data OpenStreetMap)
+dusun.geojson      -> (opsional) polygon batas tiap dusun. Properti: name, color (mis. "#3b82c4")
+batas-desa.geojson -> (opsional) polygon batas desa
+Jika dusun.geojson / batas-desa.geojson tidak ada, peta memakai batas perkiraan.
+
+Kolom fasilitas.geojson (di dalam "properties"):
+  name      nama fasilitas (wajib)
+  kat       wajib, salah satu: pemerintahan | pendidikan | kesehatan | ibadah | umum
+  jenis     mis. "Posyandu", "SD Negeri", "Masjid"
+  alamat, jam, telp, email, web, pengelola, kapasitas, akses, desc
+  layanan   daftar, mis. ["Imunisasi", "Timbang balita"]
+  foto      alamat URL foto (https://...)
+  est       true jika lokasi masih perkiraan (ikon bergaris putus-putus)
+  dusun     boleh dikosongkan; otomatis dihitung dari lokasinya
+
+Koordinat ditulis [bujur, lintang], contoh: [105.2821, -5.3256].
+Cara mudah membuatnya: QGIS, atau geojson.io (klik titik di peta, isi properti, simpan).
+Jika dua fasilitas sejenis berjarak < 30 m dari data OpenStreetMap, yang dipakai data desa.
