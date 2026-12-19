@@ -2,8 +2,6 @@
 
 Panduan penggunaan halaman Peta Desa di https://desa-karangsari.up.railway.app/peta
 
-Video demonstrasi: `Demo_Peta_Desa_Karang_Sari_Voice_Over.mp4` (durasi sekitar 54 detik, dengan pengisi suara dan teks di `Demo_Peta_Desa_Karang_Sari_Voice_Over.srt`).
-
 ## 1. Tentang Peta Digital
 
 Peta Digital Desa Karang Sari (Kecamatan Jati Agung, Kabupaten Lampung Selatan) menampilkan:
@@ -82,14 +80,3 @@ Klik ikon lapisan di pojok kanan atas peta, lalu pilih salah satu:
 - **Tampilan di ponsel**: gunakan dua jari untuk memperbesar atau memperkecil peta, dan geser untuk berpindah area.
 - **Tidak bisa kembali ke daftar**: klik **Kembali ke daftar** di bagian atas panel detail.
 - **Hasil cetak tidak sesuai**: pastikan memilih jenis citra (terbaru atau lama) yang diinginkan sebelum mencetak.
-
-## 11. Kontak dan Bantuan
-
-- **Alamat**: Jl. RA. Basyid, Desa Karang Sari, Kecamatan Jati Agung, Kabupaten Lampung Selatan, 35365
-- **Email**: desakarangsari2025@gmail.com
-- **Jam pelayanan**: 08.00 WIB s/d 17.00 WIB
-- **Halaman kontak**: https://desa-karangsari.up.railway.app/kontak
-
----
-
-*Catatan: panduan ini disusun dari halaman situs dan rekaman demo penggunaan peta. Daftar fasilitas dan data dusun dapat berubah sewaktu-waktu mengikuti pembaruan dari pemerintah desa.*
